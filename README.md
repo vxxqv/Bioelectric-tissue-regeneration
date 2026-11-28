@@ -1,5 +1,9 @@
 # Bioelectric tissue regeneration
 
+[![Repository checks](https://github.com/vxxqv/Bioelectric-tissue-regeneration/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vxxqv/Bioelectric-tissue-regeneration/actions/workflows/ci.yml)
+
+[Verification and examples](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 [Project overview and example output](https://vxxqv.github.io/#bioelectric-tissue-regeneration)
 
 The simulation asks whether a sequence of noisy voltage observations can recover a hidden target pattern and distinguish restoration from an alternate morphology. The saved figures and tables document synthetic experiments, ablations, and robustness checks.
